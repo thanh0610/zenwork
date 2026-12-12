@@ -1,0 +1,4 @@
+node_modules/
+.next/
+.zenwork-data/
+.env*.local
